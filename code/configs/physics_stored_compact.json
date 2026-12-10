@@ -1,0 +1,38 @@
+{
+  "source": "Native severe_simu/images TIFF; differentiable prediction only",
+  "target_mode": "stored_intensity",
+  "shape": [
+    1210,
+    1210
+  ],
+  "camera_pixel_size_m": 7.8E-06,
+  "factor": 1.1,
+  "pixel_size_m": 8.58E-06,
+  "wavelength_m": 9.2E-07,
+  "focal_length_m": 0.0443,
+  "num_lenses": 16,
+  "lens_edge_policy": "source_zero_phase",
+  "phase_to_radians": 25.0,
+  "phase_sampling": "full_extent_bilinear",
+  "amplitude": {
+    "kind": "ones",
+    "justification": "User explicitly requests no amplitude attenuation; identical unit amplitude on both branches"
+  },
+  "pupil": {
+    "kind": "ones",
+    "justification": "Retain the supplied simulator's full rectangular computational aperture on both branches; not a calibrated camera pupil"
+  },
+  "intensity_mode": "source_minmax",
+  "simulation_gain": 1.0,
+  "calibration_note": "User confirmed same-FOV comparison. Propagate at 1210; resize predicted intensity to native 1024 TIFF using antialiased bilinear align_corners=False; then apply identical per-sample min-max normalization to [0,1], epsilon 1e-8, matching SH encoder input convention. Fixed phase scale 25 rad and existing unit amplitude optics retained. TIFF is uint8. This changes the objective from unnormalized propagated GT to stored normalized target; does not claim physical/data distribution equality.",
+  "propagation_backend": "compact",
+  "fft_shape": [
+    2420,
+    2420
+  ],
+  "target_shape": [
+    1024,
+    1024
+  ],
+  "intensity_sampling": "full_extent_bilinear"
+}

@@ -1,0 +1,19 @@
+{
+  "samples": 10000,
+  "train_samples": 9000,
+  "held_out_samples": 1000,
+  "phase_mat_key": "phase_all",
+  "shape": [
+    256,
+    256
+  ],
+  "minimum_rad": -21.908567621638852,
+  "maximum_rad": 19.77383134349028,
+  "phase_scale_rad": 25.0,
+  "label": "images/*.tiff",
+  "image": "targets/*.mat",
+  "ref": "ref/zero_phase.tiff",
+  "label_ref": "label_ref/1.tiff",
+  "warp_mask_losstype": "none",
+  "lambda_phys": 0
+}

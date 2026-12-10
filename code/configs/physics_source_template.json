@@ -1,0 +1,17 @@
+{
+  "source": "E:/Code/Fig_visualization/SH_resolution_角谱传输聚焦.py; active 28-lens example, NOT a verified images_sys calibration",
+  "shape": null,
+  "target_mode": "propagated_gt",
+  "wavelength_m": 9.2e-7,
+  "pixel_size_m": 1.404e-5,
+  "focal_length_m": 0.0443,
+  "num_lenses": 28,
+  "lens_edge_policy": "source_zero_phase",
+  "phase_to_radians": null,
+  "phase_sampling": null,
+  "amplitude": {"kind": "source_gaussian", "w0_m": 0.0054},
+  "pupil": {"kind": "ones", "justification": "The supplied source script has a full rectangular computational aperture; verify for this dataset"},
+  "intensity_mode": "source_peak",
+  "simulation_gain": 1.0,
+  "calibration_note": null
+}

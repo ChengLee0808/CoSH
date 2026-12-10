@@ -1,0 +1,15 @@
+{
+  "data/SH_dataset.py": "326901392d768c9f6c07b950f5ff2f1675b9dfae1c74192a44d21fe6777f2c6f",
+  "data/base_dataset.py": "f8ea798ad6f8ee6fc2538f049cc4b9413028127bab66202d8e50a8b88ad3e2c9",
+  "models/networks/generator.py": "89e2cea0718aa43d8b6881129f4ebd86f500c6cbf04881fc204f04aa466e8a9d",
+  "models/pix2pix_model.py": "8f7c49581ae196a637638fa771b5f6b1c2090c26ebbf9074a486eea0d776ff29",
+  "options/base_options.py": "1a31a14f3d0f960dd51396777dc2fc3f87ca71a7e006a34164e08ca1291cc548",
+  "options/train_options.py": "30e4b170b36976221f0c8c79a01d46a30c323aa9404dfe44e9d6f77c6c044bf0",
+  "train.py": "6fb10da55cc18831136c4131ef2b2a7bf614abadfab13d2a3298da9b86caad3c",
+  "util/util.py": "e6d2880cf38fea5c49c0e396dd5b89dfb4239a4bfe3e5622a2e9ef245436dfbe",
+  "tools/smoke_train.py": "3346c9077e7ea508e3fe44d7f7febf7866481ff591d7307719ca08f159aa6324",
+  "tools/train_severe.sh": "1fc29f529fbfba27b304ca940f3a7229e1228d78dbcf9849a2c98f15961d2e05",
+  "configs/severe_simu_audit.json": "bd351686c33c5054ae3dd98c2d4d5a066071fff08aba9809bb28aeaeb15c68f7",
+  "tests/test_grayscale_training.py": "f9698e9bb8767aecae4c953cff761b4f9fe61e0fb3d73bf1a8869bc9706eb0ca",
+  "vgg/vgg19_conv.pth": "35ec6cedeccab9580cb442ee7a29c1e9312efe283e76188880937142e7a839bf"
+}

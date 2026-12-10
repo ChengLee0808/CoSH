@@ -1,0 +1,25 @@
+{
+  "source": "Shared simulation for predicted and GT phase; images_sys is only the network input",
+  "target_mode": "propagated_gt",
+  "shape": [1210, 1210],
+  "camera_pixel_size_m": 7.8e-6,
+  "factor": 1.1,
+  "pixel_size_m": 8.58e-6,
+  "wavelength_m": 9.2e-7,
+  "focal_length_m": 0.0443,
+  "num_lenses": 16,
+  "lens_edge_policy": "source_zero_phase",
+  "phase_to_radians": 25.0,
+  "phase_sampling": "full_extent_bilinear",
+  "amplitude": {
+    "kind": "ones",
+    "justification": "User explicitly requests no amplitude attenuation; identical unit amplitude on both branches"
+  },
+  "pupil": {
+    "kind": "ones",
+    "justification": "Retain the supplied simulator's full rectangular computational aperture on both branches; not a calibrated camera pupil"
+  },
+  "intensity_mode": "calibrated",
+  "simulation_gain": 1.0,
+  "calibration_note": "Paired synthetic-domain objective only. Both phase/25 tensors are converted to radians and interpolated over the confirmed same field of view onto the shared 1210 grid. Use the supplied simulator's fixed-size lens construction including zero lens phase in remainder edges. No camera background, response, gain or alignment is used. Wavelength/focal length come from the existing optical script; lens count, pixel size/factor and phase units were confirmed by the user. Unnormalized squared-field intensities are compared at unit simulation gain."
+}
